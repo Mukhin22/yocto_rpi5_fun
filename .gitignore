@@ -1,0 +1,14 @@
+# Yocto build artifacts
+build/
+tmp/
+sstate-cache/
+downloads/
+
+# Bitbake
+cache/
+bitbake-cookerdaemon.log
+
+# IDE / system
+*.swp
+*.log
+.DS_Store
