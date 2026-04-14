@@ -12,3 +12,6 @@ bitbake-cookerdaemon.log
 *.swp
 *.log
 .DS_Store
+
+# Hide wifi info
+*wlan0.conf
